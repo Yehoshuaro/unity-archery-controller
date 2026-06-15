@@ -1,0 +1,11 @@
+* text=auto
+
+*.cs   text diff=csharp eol=lf
+*.meta text eol=lf
+*.md   text eol=lf
+
+*.jpg binary
+*.png binary
+*.unity merge=binary
+*.prefab merge=binary
+*.asset merge=binary
